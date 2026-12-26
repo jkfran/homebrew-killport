@@ -4,6 +4,9 @@ class Killport < Formula
   version "0.9.1"
   license "MIT"
 
+  # Since that day, killport is part of Homebrew itself: https://formulae.brew.sh/formula/killport
+  deprecate! date: "2023-07-25", because: "isn't updated anymore; \"brew install killport\" gets the current version"
+
   on_macos do
     if Hardware::CPU.intel?
       url "#{homepage}/releases/download/v#{version}/killport-x86_64-apple-darwin.tar.gz"

@@ -2,12 +2,20 @@
 
 A custom Homebrew tap for Killport, a command-line utility to easily terminate processes running on a specific port.
 
-## Installation
+> [!IMPORTANT]
+> This tap isn't updated anymore. Killport is now [part of Homebrew itself](https://formulae.brew.sh/formula/killport), so you don't need a tap to install it:
+>
+> ```sh
+> brew install killport
+> ```
 
-To install Killport using this tap, run the following commands:
+## If you installed Killport from this tap
+
+You still have version 0.9.1, and `brew upgrade` doesn't replace it. To switch to the current version, run:
 
 ```sh
-brew tap jkfran/killport
+brew uninstall killport
+brew untap jkfran/killport
 brew install killport
 ```
 
