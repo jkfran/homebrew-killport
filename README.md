@@ -8,15 +8,16 @@ A custom Homebrew tap for Killport, a command-line utility to easily terminate p
 > ```sh
 > brew install killport
 > ```
+>
+> If you have an Intel Mac or an older version of macOS, use the [install script](https://github.com/jkfran/killport#shell-script) instead. Homebrew has no ready-made packages for these Macs anymore and would first compile many other programs, which can take hours.
 
 ## If you installed Killport from this tap
 
-You still have version 0.9.1, and `brew upgrade` doesn't replace it. To switch to the current version, run:
+You still have version 0.9.1, and `brew upgrade` doesn't replace it. Remove it and the tap, then install the current version as described above:
 
 ```sh
 brew uninstall killport
 brew untap jkfran/killport
-brew install killport
 ```
 
 ## Usage
